@@ -6,7 +6,7 @@ To install Ubuntu you can follow any number of sources on the web. However, to i
 
 `wsl --install // to install WSL`
 
-Then install Ubuntu from Windows App store.
+Then install Ubuntu from Microsoft App store (https://www.microsoft.com/store/productId/9PN20MSR04DW).
 ## 2. Install freeGLUT
 `sudo apt-get install -y freeglut3-dev // for Linux and WSL`
 
