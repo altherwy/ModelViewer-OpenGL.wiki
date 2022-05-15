@@ -1,0 +1,44 @@
+In here, I explain the required steps to run ModelViewer on Linux Ubuntu, Windows Subsystem for Linux (WSL) with Ubuntu distribution, and Mac OS.
+## 1. Install Ubuntu (or WSL with Ubuntu distribution)
+It doesn't have to be Ubuntu distribution, it could be any Debian-based distributions or even other flavors such as ArchLinux, however this guide is for Ubuntu distribution.
+
+To install Ubuntu you can follow any number of sources on the web. However, to install WSL, run the following command from your favorite Windows command line application:
+
+`wsl --install // to install WSL`
+
+Then install Ubuntu from Microsoft App store (https://www.microsoft.com/store/productId/9PN20MSR04DW).
+## 1.5. Install Homebrew (for Mac OS)
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)”`  
+Homebrew is a package manager for Mac OS similar to apt in Ubuntu. 
+## 2. Install freeGLUT
+`sudo apt-get install -y freeglut3-dev // for Linux and WSL`
+
+`brew install freeglut // for Mac OS` 
+   
+freeGLUT takes care of all the system-specific chores required for creating windows, initializing OpenGL contexts, and handling input events to allow for truly portable OpenGL programs.
+## 3. Install Eigen
+`sudo apt-get install libeigen3-dev // for Linux and WSL` 
+ 
+`brew install eigen // for Mac OS`  
+
+Eigen is C++ template library for linear algebra 
+## 4. Install build-essential (for Linux and WSL)
+`sudo apt install build-essential`
+
+build-essential contains packages required to create a Debian package (.deb) such as gcc and make. 
+## 4.5 Install Xcode command line tools (for Mac OS)
+`xcode-select --install`
+
+Xcode command line tools provides tools and utility useful for development such as make.
+## 5. Install GLEW
+`sudo apt-get install libglew-dev // for Linux and WSL`
+
+`brew install glew // for Mac OS`
+
+GLEW provides efficient run-time mechanisms for determining which OpenGL extensions are supported on the target platform.
+## 6. 
+ 
+
+
+    
+ 
