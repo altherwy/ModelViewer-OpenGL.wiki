@@ -37,12 +37,13 @@ Xcode command line tools provides tools and utility useful for development such 
 
 GLEW provides efficient run-time mechanisms for determining which OpenGL extensions are supported on the target platform.
 ## 6. export MESA_GL_VERSION_OVERRIDE=4.5 (for Linux and WSL)
-From MESA documentation, MESA_GL_VERSION_OVERRIDE changes the version of OpenGL. In my case, version 4.5 is the one working for me. You either export the command to the PATH each time you open the Terminal, or save it in the bash profile (or equivalent if you're not using bash) to elevate the need for exporting each time. If you didn't do that, you're most likely to encounter the following error
-`X Error of failed request:  GLXBadFBConfig 
-Major opcode of failed request:  148 (GLX)  
-Minor opcode of failed request:  0 ()  
-Serial number of failed request:  39  
-Current serial number in output stream:  39`
+From MESA documentation, MESA_GL_VERSION_OVERRIDE changes the version of OpenGL. In my case, version 4.5 is the one working for me. You either export the command to the PATH each time you open the Terminal, or save it in the bash profile (or equivalent if you're not using bash) to elevate the need for exporting each time. If you didn't do that, you're most likely to encounter the following error  
+
+    X Error of failed request:  GLXBadFBConfig
+    Major opcode of failed request:  148 (GLX)    
+    Minor opcode of failed request:  0 ()  
+    Serial number of failed request:  39  
+    Current serial number in output stream:  39
 
 To figure out your version of OpenGL, I recommend you to install GLView (https://www.realtech-vr.com/home/glview) 
  
