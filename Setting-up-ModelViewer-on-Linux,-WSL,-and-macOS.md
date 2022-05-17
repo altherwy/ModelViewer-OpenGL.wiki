@@ -48,7 +48,7 @@ From MESA documentation, MESA_GL_VERSION_OVERRIDE changes the version of OpenGL.
 
 To figure out your version of OpenGL, I recommend you to install GLView (https://www.realtech-vr.com/home/glview) 
 ## 7. -Wno-deprecated-declarations (for macOS)
-in the Makefile, the expression _-Wno-deprecated-declarations_ is added to the macOS flag to silence the warnings about deprecated OpenGL functions in the macOS. This is because Apple has stopped supporting and updating OpenGL since Mojave and iOS 12 in favour of their new graphic libraries, _Metal API_.  
+in the Makefile, the expression _-Wno-deprecated-declarations_ is added to the macOS flag to silence the warnings about deprecated OpenGL functions in the macOS. This is because Apple has stopped supporting and updating OpenGL since Mojave and iOS 12 in favour of their new 3D graphic libraries, _Metal_ (https://developer.apple.com/metal/).  
  
 
 
