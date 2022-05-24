@@ -4,4 +4,4 @@ This repo represents a 3D model viewer (in C++/OpenGL) that can read in a descri
 
 The wiki contains the following pages:
 1. Setting up the program to work on Linux (as well as Windows Subsystem for Linux (WSL)) and Mac OS.
-2. Code files explanation
+2. The list of commands to manipulate the mesh model.
