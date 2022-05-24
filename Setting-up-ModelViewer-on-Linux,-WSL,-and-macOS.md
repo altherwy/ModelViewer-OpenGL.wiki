@@ -50,10 +50,10 @@ To figure out your version of OpenGL, I recommend you to install GLView (https:/
 ## 7. -Wno-deprecated-declarations (for macOS)
 in the Makefile, the expression _-Wno-deprecated-declarations_ is added to the macOS flag to silence the warnings about deprecated OpenGL functions in the macOS. This is because Apple has stopped supporting and updating OpenGL since Mojave and iOS 12 in favour of their new 3D graphic libraries, _Metal_ (https://developer.apple.com/metal/).  
 
-## 8. Build the program 
+## 8. Build and Run the program 
 Go to the program directory, specifically the _src_ folder, then run the following:  
 `make modelviewer`  
-then go back to the main folder and do the following  
+then go back to the main folder and do the following to run the model  
 `./modelviewer doc/<name.obj>  // for example, ./modelviewer doc/hand.obj`
  
 
