@@ -7,4 +7,4 @@ The wiki contains the following pages:
 2. The list of commands to manipulate the mesh model.  
 
 ## Examples of the ModelViewer
-
+![](https://github.com/altherwy/ModelViewer-OpenGL/blob/main/examples/hand model.jpg)
